@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TC Training | Personal Training</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Anton (Display), Lexend (Body), JetBrains Mono (Labels) -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Lexend:wght@300;400;500&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+    "primary": "#ffffff",
+    "secondary": "#d1d1d1",
+
+    "background": "#000000",
+    "surface": "#0a0a0a",
+    "surface-dim": "#000000",
+    "surface-bright": "#1a1a1a",
+
+    "surface-container-lowest": "#050505",
+    "surface-container-low": "#111111",
+    "surface-container": "#181818",
+    "surface-container-high": "#202020",
+    "surface-container-highest": "#2a2a2a",
+
+    "primary-container": "#ff0000",
+    "primary-fixed": "#ff0000",
+    "primary-fixed-dim": "#cc0000",
+    "surface-tint": "#ff0000",
+
+    "on-primary": "#ffffff",
+    "on-primary-container": "#ffffff",
+    "on-primary-fixed": "#ffffff",
+    "on-primary-fixed-variant": "#ffffff",
+
+    "secondary-container": "#2a2a2a",
+    "secondary-fixed": "#d1d1d1",
+    "secondary-fixed-dim": "#b5b5b5",
+    "on-secondary": "#ffffff",
+    "on-secondary-container": "#ffffff",
+    "on-secondary-fixed": "#ffffff",
+    "on-secondary-fixed-variant": "#ffffff",
+
+    "tertiary-fixed": "#d1d1d1",
+    "tertiary-fixed-dim": "#b5b5b5",
+    "on-tertiary": "#ffffff",
+    "on-tertiary-container": "#ffffff",
+    "on-tertiary-fixed": "#ffffff",
+    "on-tertiary-fixed-variant": "#ffffff",
+
+    "on-background": "#ffffff",
+    "on-surface": "#ffffff",
+    "on-surface-variant": "#cfcfcf",
+
+    "surface-variant": "#2a2a2a",
+    "outline": "#555555",
+    "outline-variant": "#333333",
+
+    "inverse-surface": "#ffffff",
+    "inverse-on-surface": "#000000",
+    "inverse-primary": "#990000",
+
+    "error": "#ff4d4d",
+    "on-error": "#ffffff",
+    "on-error-container": "#ffffff"
+},
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "xl": "80px",
+                    "margin-mobile": "16px",
+                    "xs": "4px",
+                    "base": "8px",
+                    "sm": "12px",
+                    "margin-desktop": "40px",
+                    "md": "24px",
+                    "gutter": "20px",
+                    "lg": "48px"
+            },
+            "fontFamily": {
+                    "stats-lg": ["Anton"],
+                    "body-md": ["Lexend"],
+                    "display-lg": ["Anton"],
+                    "body-lg": ["Lexend"],
+                    "headline-md": ["Anton"],
+                    "headline-lg-mobile": ["Anton"],
+                    "headline-lg": ["Anton"],
+                    "label-md": ["JetBrains Mono"]
+            },
+            "fontSize": {
+                    "stats-lg": ["40px", {"lineHeight": "40px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["72px", {"lineHeight": "72px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "36px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "52px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-stroke {
+            -webkit-text-stroke: 1px rgba(255,255,255,0.3);
+            color: transparent;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+
+<header class="fixed top-0 left-0 w-full z-50 bg-background border-b border-outline-variant">
+    <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-base">
+
+        <div class="flex items-center gap-base">
+            <!-- Put your logo image here if you have one -->
+            <span class="text-headline-md font-headline-md text-primary tracking-tighter">
+                TC Training
+            </span>
+        </div>
+
+        <a href="#contact"
+           class="border-2 border-primary px-4 py-2 uppercase hover:bg-primary-container transition-all">
+            Contact Me
+        </a>
+
+    </div>
+</header>
+<main class="pt-16 pb-24 md:pb-0">
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex flex-col justify-end px-margin-mobile pb-xl overflow-hidden md:flex-row md:items-center md:justify-between md:px-margin-desktop md:gap-lg">
+<div class="absolute inset-0 z-0 flex items-center justify-end pr-16 hidden md:flex">
+
+    <div class="text-right select-none">
+
+        <div class="text-[140px] font-black leading-none text-primary-container opacity-30">
+            TC
+        </div>
+
+        <div class="text-5xl font-bold uppercase tracking-widest">
+            TRAINING
+        </div>
+
+        <div class="mt-4 text-xl uppercase tracking-[0.4em] text-secondary">
+            HEALTH • DISCIPLINE • RESULTS
+        </div>
+
+    </div>
+
+</div>
+<div class="relative z-10 max-w-2xl">
+<span class="text-primary-container font-label-md text-label-md uppercase tracking-widest mb-sm block">PREMIUM PERFORMANCE</span>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg uppercase mb-md leading-none">
+                    Transform Your Life <br/>
+<span class="text-primary-container">With Expert Coaching</span>
+</h1>
+<p class="text-secondary font-body-lg text-body-lg mb-lg max-w-lg">
+                    Success starts with a goal. I help individuals create a clear plan, stay committed, and turn their fitness goals into achievements.
+                </p>
+<div class="flex flex-col sm:flex-row gap-base">
+<button
+    onclick="openContactModal()"
+    class="bg-primary-container text-on-primary-container font-headline-md text-headline-md px-lg py-sm uppercase active:scale-95 transition-transform text-center inline-block">
+    START TODAY
+</button>
+
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="px-margin-mobile py-xl md:px-margin-desktop bg-surface-container-low"></section>
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-lg items-center">
+<div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile uppercase mb-md border-l-4 border-primary-container pl-sm">Philosophy</h2>
+<div class="space-y-md text-secondary font-body-lg text-body-lg">
+<p>I believe lasting results come from consistency, balance, and a clear sense of purpose. My approach focuses on building healthy habits, achieving meaningful goals, and developing the confidence to become the person you want to be.</p>
+    <div class="grid grid-cols-1 gap-sm pt-base">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+<span class="font-label-md text-label-md uppercase tracking-tighter">HEALTH: Creating habits that support long-term wellness.</span>
+</div>
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">speed</span>
+<span class="font-label-md text-label-md uppercase tracking-tighter">GOALS: Building a clear path toward meaningful results.</span>
+</div>
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-label-md text-label-md uppercase tracking-tighter">CONFIDENCE: Becoming stronger physically and mentally every day.</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative group">
+
+
+        <!-- LEFT SIDE CONTENT -->
+        <div class="flex-1">
+            <!-- your text goes here -->
+        </div>
+
+        <!-- RIGHT SIDE IMAGE -->
+        <div class="flex-shrink-0 ml-auto">
+           <img
+    src="HS.jpeg"
+    alt="Tanner Carlson"
+    class="w-[340px] h-[340px] rounded-full object-cover border-5 border-primary-container"
+    style="object-position: 20% 51;">
+        </div>
+
+    </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Rates Section -->
+<section id="programs" class="scroll-mt-24 px-margin-mobile py-xl md:px-margin-desktop bg-background"></section>
+<div class="text-center mb-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile uppercase mb-xs md:font-headline-lg md:text-headline-lg">Training Tiers</h2>
+
+<p class="text-secondary text-xs md:text-sm mb-sm">
+All sessions are 60-minutes
+</p>
+
+<div class="h-1 w-24 bg-primary-container mx-auto"></div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md max-w-6xl mx-auto">
+<!-- Kickstart -->
+<div class="bg-surface-container-low border-2 border-outline-variant p-md flex flex-col hover:border-primary-container transition-colors">
+<span class="font-label-md text-label-md text-secondary uppercase mb-sm">Level 01</span>
+<h3 class="font-headline-md text-headline-md uppercase mb-base">FOUNDATION</h3>
+<div class="mb-md">
+<span class="font-stats-lg text-stats-lg text-primary">$220</span>
+<span class="font-label-md text-label-md text-secondary uppercase">/ 4 sessions</span>
+</div>
+<ul class="space-y-sm font-body-md text-body-md text-secondary mb-xl flex-grow">
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Free Initial Consultation</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Form Optimization</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Goal Setting</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Nutrition Planning</li>
+</ul>
+
+</div>
+<!-- Performance -->
+<div class="bg-surface-container-high border-2 border-primary-container p-md flex flex-col relative scale-105 z-10 shadow-[0_0_20px_rgba(195,244,0,0.1)]">
+<div class="absolute -top-4 right-md bg-primary-container text-on-primary-container px-sm py-xs font-label-md text-[10px] uppercase">Most Popular</div>
+<span class="font-label-md text-label-md text-primary-container uppercase mb-sm">Level 02</span>
+<h3 class="font-headline-md text-headline-md uppercase mb-base">MOMENTUM</h3>
+<div class="mb-md">
+<span class="font-stats-lg text-stats-lg text-primary">$400</span>
+<span class="font-label-md text-label-md text-secondary uppercase">/ 8 sessions</span>
+</div>
+<ul class="space-y-sm font-body-md text-body-md text-secondary mb-xl flex-grow">
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Free Initial Consultation</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Form Optimization</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Goal Setting</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Nutrition Planning</li>
+
+</ul>
+
+</div>
+<!-- Elite -->
+<div class="bg-surface-container-low border-2 border-outline-variant p-md flex flex-col hover:border-primary-container transition-colors">
+<span class="font-label-md text-label-md text-secondary uppercase mb-sm">Level 03</span>
+<h3 class="font-headline-md text-headline-md uppercase mb-base">RESULTS</h3>
+<div class="mb-md">
+<span class="font-stats-lg text-stats-lg text-primary">$540</span>
+<span class="font-label-md text-label-md text-secondary uppercase">/ 12 sessions</span>
+</div>
+<ul class="space-y-sm font-body-md text-body-md text-secondary mb-xl flex-grow">
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Free Initial Consultation</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Form Optimization</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Goal Setting</li>
+<li class="flex items-center gap-xs"><span class="material-symbols-outlined text-primary-container text-[18px]">check_circle</span> Nutrition Planning</li>
+</ul>
+
+</div>
+</div>
+</section>
+<!-- Nutrition Section (Card Based) -->
+<section class="px-margin-mobile py-xl md:px-margin-desktop bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto">
+<div class="mb-lg">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile uppercase">Nutrition <span class="text-primary-container">&amp; Fueling</span></h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="bg-surface-container p-lg border-b-4 border-primary-container">
+<span class="material-symbols-outlined text-[48px] text-primary mb-md" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<h3 class="font-headline-md text-headline-md uppercase mb-sm">Nutrition Accountability</h3>
+<p class="font-body-md text-body-md text-secondary">You don't have to figure everything out on your own. Together, we'll build a sustainable nutrition plan, and I'll be there through regular check-ins to offer support, adjustments, and accountability as you progress</p>
+</div>
+
+</div>
+</div>
+</section>
+<!-- QR Code Section -->
+<!-- Contact Section -->
+<section class="px-margin-mobile py-xl md:px-margin-desktop flex flex-col items-center bg-background">
+    <div class="bg-surface-container-high border-2 border-outline-variant p-lg max-w-sm w-full text-center">
+        <div id="contact">
+        <h2 class="font-headline-md text-headline-md uppercase mb-md">Contact Me</h2>
+</div>
+        <p class="font-label-md text-label-md uppercase text-secondary mb-sm">
+            Phone
+        </p>
+        <a href="tel:7158160130" class="font-body-lg text-body-lg text-primary block mb-md">
+            715-816-0130
+        </a>
+
+        <div class="h-[2px] w-full bg-outline-variant mb-md"></div>
+
+        <p class="font-label-md text-label-md uppercase text-secondary mb-sm">
+            Email
+        </p>
+        <a href="mailto:tannerry@icloud.com" class="font-body-lg text-body-lg text-primary block mb-md">
+            tannerry@icloud.com
+        </a>
+
+        <div class="h-[2px] w-full bg-outline-variant mb-md"></div>
+
+        <p class="font-body-md text-body-md text-primary">
+            Reach out to discuss coaching/training, nutrition, accountability, and how to get started with me!
+        </p>
+     
+      
+
+        
+        
+</div>
+    </div>
+</section>
+    </div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant flex flex-col items-center gap-sm px-margin-mobile py-lg text-center">
+<div class="text-primary font-headline-md uppercase tracking-tighter mb-base">ELITE PERFORMANCE</div>
+</div>
+<p class="font-label-md text-label-md text-secondary">© TC Training. ALL RIGHTS RESERVED.</p>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+
+<script>
+        // Simple scroll reveal effect for cards
+        const observerOptions = {
+            threshold: 0.1
+        };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.bg-surface-container-low, .bg-surface-container').forEach(el => {
+            el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+            observer.observe(el);
+        });
+    </script>
+    <div id="contactModal"
+     class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4">
+
+    <div class="bg-white text-black rounded-xl p-6 max-w-lg w-full relative">
+
+        <button onclick="closeContactModal()"
+                class="absolute top-4 right-4 text-2xl font-bold">
+            ✕
+        </button>
+
+        <h2 class="text-2xl font-bold mb-4">
+            Start Your Fitness Journey
+        </h2>
+
+        <form action="https://formspree.io/f/xpqedwod"
+              method="POST"
+              class="space-y-4">
+
+            <input type="text" name="name" placeholder="Name" required
+                   class="w-full border p-3 rounded">
+
+            <input type="email" name="email" placeholder="Email" required
+                   class="w-full border p-3 rounded">
+
+            <input type="tel" name="phone" placeholder="Phone Number"
+                   class="w-full border p-3 rounded">
+
+            <textarea name="message"
+                      rows="4"
+                      placeholder="Tell me about your goals..."
+                      required
+                      class="w-full border p-3 rounded"></textarea>
+
+            <button type="submit"
+                    class="w-full bg-red-600 text-white py-3 rounded-lg font-semibold">
+                Send Inquiry
+            </button>
+
+        </form>
+
+    </div>
+</div>
+<script>
+function openContactModal() {
+    document.getElementById('contactModal').classList.remove('hidden');
+}
+
+function closeContactModal() {
+    document.getElementById('contactModal').classList.add('hidden');
+}
+
+document.getElementById('contactModal').addEventListener('click', function(e) {
+    if (e.target === this) {
+        closeContactModal();
+    }
+});
+</script>
+</body></html>
